@@ -1,4 +1,4 @@
-27242134568869953
+27243945355481369
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -107960,6 +107960,13 @@ QFN NoLead ST_UFQFPN48 Analog_CP-48-13 JEDEC_MO-220-WKKD-4
 0
 65
 49
+custom_library
+SN74LVC1G373DBVR
+DBV (R-PDSO-G6)
+Integrated Circuit
+0
+6
+6
 custom_library
 SOTFL50P162X60-6N
 SOT563

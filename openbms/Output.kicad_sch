@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "OpenBMS")
-		(date "2026-09-24")
-		(rev "B")
+		(date "2026-12-11")
+		(rev "C")
 		(comment 2 "More at openbatt.dev")
 		(comment 3 "Designed by OpenBatt team")
 		(comment 4 "Open Source Battery Management System")

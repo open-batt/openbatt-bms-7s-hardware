@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "OpenBMS")
-		(date "2026-09-24")
-		(rev "B")
+		(date "2026-12-11")
+		(rev "C")
 		(comment 2 "More at openbatt.dev")
 		(comment 3 "Designed by OpenBatt team")
 		(comment 4 "Open Source Battery Management System")
@@ -649,6 +649,155 @@
 				)
 			)
 			(symbol "BAT54J_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:DZ2S120X0L"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DZ2S120X0L"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SOD-523"
+				(at 0 -4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://industrial.panasonic.com/content/data/SC/ds/ds4/DZ2S12000L_E.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "150mW Silicon Planar Zener Diode, 12V, SOD-523"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "zener diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "D?SOD?523*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DZ2S120X0L_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DZ2S120X0L_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -1760,6 +1909,9 @@
 			(embedded_fonts no)
 		)
 		(symbol "custom_library:DMP68D1LVQ-7"
+			(pin_numbers
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3115,7 +3267,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text_box "About:\n- TPS1200 is main battery switch. It controller power FETs and protect against battery overvoltage, undervoltage and overcurrent\n\nDesign Parameters:\n- 7-cell battery, minimum cut-off voltage 2.5V x 7 = 17.5V (set by EN/UVLO and OV resistors)\n- 7 cell battery, maximum cut-off voltage 4.3V x 7 = 30.1V (set by EN/UVLO and OV resistors)\n- Maximum battery cut-off current = 20A (set by shunt resistor and ISCP resistor)\n- Burn-out fuse will blow at 25A within 0.3~0.6S\n\nHow to use it:\n1) Set DRV_MAIN_EN to 1 to enable TPS1200\n2) Set DRV_PRE_FET_EN to 1 to start precharge/predischarge (optional)\n3) Set DRV_FET_EN to 1 to enable main FETs. This enables battery charge/discharge\n4) Watch for DRV_FLT_GD. When 1, FET gate voltage is good\n5) Watch for ~{FLT}. When 0, there is a fault present (overvoltage, undervoltage, excesive current..)\n"
+	(text_box "About:\n- TPS12000 is the main battery switch. It controls the power FETs and protects against battery overvoltage, undervoltage and short circuit\n\nDesign Parameters:\n- 7-cell battery, enable / undervoltage cut-off ~16V (set by EN/UVLO resistors R97/R117)\n- 7-cell battery, overvoltage cut-off ~31.7V (set by OV resistors R95/R99)\n- Short-circuit cut-off current ~35A (set by shunt resistor R103 and ISCP resistor R101)\n- 30A fuse as the last level of protection\n\nHow to use it:\n1) DRV_MAIN_EN and DRV_FET_EN come from the latches U21/U22 (see MCU sheet)\n2) Set DRV_MAIN_EN to 1 to enable TPS12000\n3) Set DRV_PRE_FET_EN to 1 to start precharge/predischarge (optional)\n4) Set DRV_FET_EN to 1 to enable main FETs. This enables battery charge/discharge\n5) Watch for ~{FLT}. When 0, there is a fault present (overvoltage, undervoltage, short circuit)"
 		(exclude_from_sim no)
 		(at 17.78 20.32 0)
 		(size 109.22 36.83)
@@ -3191,12 +3343,6 @@
 		(uuid "41f94571-3caf-453a-8228-05e095d42051")
 	)
 	(junction
-		(at 344.17 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "439d995e-3dd4-48fd-a318-21f70712404e")
-	)
-	(junction
 		(at 116.84 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3245,13 +3391,19 @@
 		(uuid "7d57a0a5-246b-4590-8e12-b679fed853d8")
 	)
 	(junction
+		(at 337.82 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "935d96f6-f799-4ac4-8d35-6864fb3d2bd6")
+	)
+	(junction
 		(at 233.68 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9462a0f1-41ef-4c0a-a0d9-318b66816943")
 	)
 	(junction
-		(at 320.04 125.73)
+		(at 327.66 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "992b4e7a-fd9e-4b0c-a0d1-854967547764")
@@ -3263,16 +3415,16 @@
 		(uuid "9c355591-0e05-4a97-9b6f-cf51ae78dbf3")
 	)
 	(junction
-		(at 330.2 109.22)
+		(at 350.52 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9c8392f1-0755-4329-a76d-6c983d9f5827")
+		(uuid "af6b90ca-f9a7-4bcb-9832-1cb49cd3c13c")
 	)
 	(junction
-		(at 330.2 100.33)
+		(at 337.82 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a0460903-b1d7-4180-a4ed-c7717cf33294")
+		(uuid "b6612962-b167-4a85-9d23-8bbaf2450cd9")
 	)
 	(junction
 		(at 95.25 99.06)
@@ -3303,6 +3455,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb1263be-1257-491f-af3d-92ab944ffdae")
+	)
+	(junction
+		(at 340.36 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe44e476-eec7-473b-9b6e-ad13da98e07a")
 	)
 	(no_connect
 		(at 187.96 154.94)
@@ -3350,6 +3508,16 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 128.27) (xy 337.82 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06f17b48-c264-4fad-ab77-70bcd5ecd5ca")
+	)
+	(wire
+		(pts
 			(xy 233.68 135.89) (xy 233.68 139.7)
 		)
 		(stroke
@@ -3357,36 +3525,6 @@
 			(type default)
 		)
 		(uuid "09f2b7d6-3220-4cdb-8f2c-bcd2df50f4d3")
-	)
-	(wire
-		(pts
-			(xy 355.6 116.84) (xy 355.6 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b359dcc-24aa-496a-b888-ebf8adc97b39")
-	)
-	(wire
-		(pts
-			(xy 372.11 123.19) (xy 372.11 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e22660a-8693-46ce-a313-22233d47fd15")
-	)
-	(wire
-		(pts
-			(xy 360.68 118.11) (xy 360.68 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1093a08c-1d6b-40ed-8497-1441a45aa7c2")
 	)
 	(wire
 		(pts
@@ -3420,26 +3558,6 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 109.22) (xy 330.2 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14dcae79-295f-4571-9ef4-d3773aec2936")
-	)
-	(wire
-		(pts
-			(xy 345.44 109.22) (xy 344.17 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c9e1987-505b-456d-b1ad-9d36c1972c82")
-	)
-	(wire
-		(pts
 			(xy 160.02 166.37) (xy 160.02 181.61)
 		)
 		(stroke
@@ -3447,16 +3565,6 @@
 			(type default)
 		)
 		(uuid "1de15106-f879-4277-86f0-21a6e45b3d2d")
-	)
-	(wire
-		(pts
-			(xy 360.68 100.33) (xy 375.92 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e1ae5c0-bd55-4a78-b1d6-a73fd0ae9d72")
 	)
 	(wire
 		(pts
@@ -3520,7 +3628,17 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 130.81) (xy 330.2 137.16)
+			(xy 337.82 130.81) (xy 361.95 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "258ac526-d9ae-4742-afc6-00250abe1bb9")
+	)
+	(wire
+		(pts
+			(xy 337.82 156.21) (xy 337.82 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3560,6 +3678,26 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 121.92) (xy 337.82 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e79b746-530e-412e-8ffb-361e92744e5e")
+	)
+	(wire
+		(pts
+			(xy 322.58 130.81) (xy 322.58 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e81dac1-ea04-492b-b6b3-2093aabf2da9")
+	)
+	(wire
+		(pts
 			(xy 116.84 99.06) (xy 143.51 99.06)
 		)
 		(stroke
@@ -3570,7 +3708,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 116.84) (xy 330.2 120.65)
+			(xy 337.82 142.24) (xy 337.82 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3620,7 +3758,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 134.62) (xy 320.04 137.16)
+			(xy 327.66 160.02) (xy 327.66 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3670,13 +3808,13 @@
 	)
 	(wire
 		(pts
-			(xy 372.11 109.22) (xy 370.84 109.22)
+			(xy 340.36 102.87) (xy 340.36 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4490d76d-0ece-40c1-9c66-9264bd169562")
+		(uuid "40756cf4-f9bc-4359-a58d-cbc4aa418b92")
 	)
 	(wire
 		(pts
@@ -3760,7 +3898,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 100.33) (xy 302.26 100.33)
+			(xy 298.45 99.06) (xy 335.28 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3777,6 +3915,16 @@
 			(type default)
 		)
 		(uuid "59daf1a6-0ccc-487f-82fa-e4e1912807c4")
+	)
+	(wire
+		(pts
+			(xy 335.28 102.87) (xy 335.28 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f2031da-9309-411d-9bdb-144fba8b219e")
 	)
 	(wire
 		(pts
@@ -3820,6 +3968,26 @@
 	)
 	(wire
 		(pts
+			(xy 350.52 110.49) (xy 350.52 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "659d03d6-e2ae-44b1-8318-ce950d2fb244")
+	)
+	(wire
+		(pts
+			(xy 364.49 99.06) (xy 368.3 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6649e241-2968-4c1f-9a87-3d31b3c4c155")
+	)
+	(wire
+		(pts
 			(xy 217.17 99.06) (xy 233.68 99.06)
 		)
 		(stroke
@@ -3827,6 +3995,16 @@
 			(type default)
 		)
 		(uuid "66c4f183-5807-40f3-b319-09652423cc24")
+	)
+	(wire
+		(pts
+			(xy 337.82 130.81) (xy 337.82 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "670b9e05-8ed2-4b4f-8042-144811e135c8")
 	)
 	(wire
 		(pts
@@ -3870,16 +4048,6 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 109.22) (xy 344.17 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ae67232-f8ce-482f-a4d4-767969a4ce11")
-	)
-	(wire
-		(pts
 			(xy 76.2 99.06) (xy 85.09 99.06)
 		)
 		(stroke
@@ -3900,13 +4068,13 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 100.33) (xy 360.68 101.6)
+			(xy 340.36 99.06) (xy 359.41 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6df542cf-2d17-4d6a-a5d8-266dd43382b1")
+		(uuid "6e83bbcc-af88-4c7c-a041-f2c6b0e13373")
 	)
 	(wire
 		(pts
@@ -3930,6 +4098,26 @@
 	)
 	(wire
 		(pts
+			(xy 361.95 130.81) (xy 361.95 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71c874fa-3aaf-4806-9bbd-0f9cde1064ac")
+	)
+	(wire
+		(pts
+			(xy 337.82 130.81) (xy 322.58 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7236dde6-c1ec-484c-9575-d570cd7262a6")
+	)
+	(wire
+		(pts
 			(xy 147.32 193.04) (xy 147.32 190.5)
 		)
 		(stroke
@@ -3937,6 +4125,16 @@
 			(type default)
 		)
 		(uuid "73202b88-f563-49af-b2ad-857f7426cbd8")
+	)
+	(wire
+		(pts
+			(xy 340.36 118.11) (xy 340.36 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73eaf3e7-852d-4494-8d99-0410b984f1e9")
 	)
 	(wire
 		(pts
@@ -3970,17 +4168,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 109.22) (xy 330.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ee0d080-9cd8-43ff-b04d-643d648ecf43")
-	)
-	(wire
-		(pts
-			(xy 320.04 125.73) (xy 322.58 125.73)
+			(xy 327.66 151.13) (xy 330.2 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4120,16 +4308,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 109.22) (xy 330.2 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "924821b4-2909-4df1-87cc-7f7bf0eb4209")
-	)
-	(wire
-		(pts
 			(xy 88.9 157.48) (xy 130.81 157.48)
 		)
 		(stroke
@@ -4150,16 +4328,6 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 100.33) (xy 330.2 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "971d2c3e-7985-4e1a-b631-a2b351681fa0")
-	)
-	(wire
-		(pts
 			(xy 138.43 177.8) (xy 149.86 177.8)
 		)
 		(stroke
@@ -4170,7 +4338,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 129.54) (xy 320.04 125.73)
+			(xy 327.66 154.94) (xy 327.66 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4197,16 +4365,6 @@
 			(type default)
 		)
 		(uuid "9eecbf52-9fdf-4f49-91ff-790e315e0512")
-	)
-	(wire
-		(pts
-			(xy 344.17 123.19) (xy 372.11 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a38d9deb-d9d7-4ef1-9962-bd665a21ca5f")
 	)
 	(wire
 		(pts
@@ -4250,6 +4408,16 @@
 	)
 	(wire
 		(pts
+			(xy 350.52 110.49) (xy 361.95 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a665e21c-d632-4e16-8edb-15181fe6f7ac")
+	)
+	(wire
+		(pts
 			(xy 175.26 107.95) (xy 175.26 106.68)
 		)
 		(stroke
@@ -4257,6 +4425,16 @@
 			(type default)
 		)
 		(uuid "a67edfd7-564e-444d-b13e-4d97f9be64d4")
+	)
+	(wire
+		(pts
+			(xy 350.52 120.65) (xy 350.52 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a960028f-5272-4207-8b48-a2aaf5b72453")
 	)
 	(wire
 		(pts
@@ -4380,16 +4558,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 118.11) (xy 360.68 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b82773dc-4435-494c-8aa7-a7dba01c6f32")
-	)
-	(wire
-		(pts
 			(xy 95.25 111.76) (xy 109.22 111.76)
 		)
 		(stroke
@@ -4420,13 +4588,13 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 100.33) (xy 355.6 100.33)
+			(xy 337.82 121.92) (xy 335.28 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c30a2b2c-adf3-4a1a-aefe-7b17045a9e6a")
+		(uuid "c29c0a37-1764-4908-b560-4239a6c175f7")
 	)
 	(wire
 		(pts
@@ -4437,6 +4605,16 @@
 			(type default)
 		)
 		(uuid "c38340b2-efbc-4e76-8161-42d0c60fb756")
+	)
+	(wire
+		(pts
+			(xy 322.58 110.49) (xy 325.12 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c669a8da-4d97-42bc-b2a0-be44511594a2")
 	)
 	(wire
 		(pts
@@ -4470,6 +4648,16 @@
 	)
 	(wire
 		(pts
+			(xy 335.28 121.92) (xy 335.28 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d05be58f-f3e0-46e5-8efd-61227ba9104f")
+	)
+	(wire
+		(pts
 			(xy 153.67 83.82) (xy 143.51 83.82)
 		)
 		(stroke
@@ -4480,7 +4668,17 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 125.73) (xy 312.42 125.73)
+			(xy 340.36 121.92) (xy 337.82 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d659f9b5-44c1-494d-a202-3bff4c30864e")
+	)
+	(wire
+		(pts
+			(xy 327.66 151.13) (xy 320.04 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4560,6 +4758,16 @@
 	)
 	(wire
 		(pts
+			(xy 350.52 121.92) (xy 340.36 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dde6d0c4-728d-4ff1-890a-1a93c712fb59")
+	)
+	(wire
+		(pts
 			(xy 121.92 125.73) (xy 121.92 128.27)
 		)
 		(stroke
@@ -4597,16 +4805,6 @@
 			(type default)
 		)
 		(uuid "e5fe0174-b0bf-4ddb-9e00-0afbe7381c60")
-	)
-	(wire
-		(pts
-			(xy 330.2 100.33) (xy 330.2 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7851644-8fc4-4ad3-b2a7-178a8f1bd627")
 	)
 	(wire
 		(pts
@@ -4660,16 +4858,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 101.6) (xy 355.6 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc332f07-2724-452f-8467-de0cd203ff54")
-	)
-	(wire
-		(pts
 			(xy 111.76 144.78) (xy 111.76 146.05)
 		)
 		(stroke
@@ -4709,7 +4897,7 @@
 		(uuid "a68ec161-3d3d-4f71-8f02-295b4f541385")
 	)
 	(label "BATT_PWR_VCC_FUSED"
-		(at 302.26 100.33 0)
+		(at 298.45 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4719,7 +4907,7 @@
 		(uuid "bcb383a3-7928-4250-841e-e74f4ef658e0")
 	)
 	(label "SYS_VCC"
-		(at 375.92 100.33 0)
+		(at 368.3 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4758,7 +4946,7 @@
 	)
 	(hierarchical_label "DRV_PRE_FET_EN"
 		(shape input)
-		(at 312.42 125.73 180)
+		(at 320.04 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5458,7 +5646,7 @@
 	)
 	(symbol
 		(lib_id "custom_library:DMP68D1LVQ-7")
-		(at 359.41 130.81 0)
+		(at 336.55 88.9 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5466,7 +5654,7 @@
 		(dnp no)
 		(uuid "26583b43-d218-4341-90e8-bb5e2e8f8e72")
 		(property "Reference" "U18"
-			(at 364.998 117.094 0)
+			(at 330.962 102.616 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5474,7 +5662,7 @@
 			)
 		)
 		(property "Value" "DMP68D1LVQ-7"
-			(at 358.902 120.142 0)
+			(at 337.312 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5482,7 +5670,7 @@
 			)
 		)
 		(property "Footprint" "custom_library:SOTFL50P162X60-6N"
-			(at 378.46 225.73 0)
+			(at 317.5 -6.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5492,7 +5680,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/DMP68D1LVQ.pdf"
-			(at 378.46 325.73 0)
+			(at 317.5 -106.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5502,7 +5690,7 @@
 			)
 		)
 		(property "Description" "Mosfet Array 60V 238mA (Ta) 500mW (Ta) Surface Mount SOT-563"
-			(at 368.808 141.224 0)
+			(at 327.152 78.486 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5511,7 +5699,7 @@
 			)
 		)
 		(property "Height" "0.6"
-			(at 378.46 525.73 0)
+			(at 317.5 -306.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5521,7 +5709,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Diodes Incorporated"
-			(at 378.46 625.73 0)
+			(at 317.5 -406.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5531,7 +5719,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "DMP68D1LVQ-7"
-			(at 378.46 725.73 0)
+			(at 317.5 -506.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5541,7 +5729,7 @@
 			)
 		)
 		(property "Mouser Part Number" "621-DMP68D1LVQ-7"
-			(at 378.46 825.73 0)
+			(at 317.5 -606.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5551,7 +5739,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DMP68D1LVQ-7?qs=mELouGlnn3d4MCt2LHCMCg%3D%3D"
-			(at 378.46 925.73 0)
+			(at 317.5 -706.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5561,7 +5749,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 378.46 1025.73 0)
+			(at 317.5 -806.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5571,7 +5759,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 378.46 1125.73 0)
+			(at 317.5 -906.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5581,7 +5769,7 @@
 			)
 		)
 		(property "Package" "SOT-563"
-			(at 359.41 130.81 0)
+			(at 336.55 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5590,7 +5778,7 @@
 			)
 		)
 		(property "Pakcage" ""
-			(at 359.41 130.81 0)
+			(at 336.55 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5633,7 +5821,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 340.36 100.33 90)
+		(at 361.95 99.06 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5641,7 +5829,7 @@
 		(dnp no)
 		(uuid "2967934e-7aed-4a8e-b311-2c6c777a0e12")
 		(property "Reference" "R90"
-			(at 338.074 102.616 90)
+			(at 359.664 101.346 90)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -5649,8 +5837,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100R"
-			(at 338.074 104.394 90)
+		(property "Value" "300R"
+			(at 359.664 103.124 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5659,7 +5847,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 340.36 100.33 0)
+			(at 361.95 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5668,7 +5856,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 340.36 100.33 0)
+			(at 361.95 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5677,7 +5865,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 340.36 100.33 0)
+			(at 361.95 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5686,7 +5874,7 @@
 			)
 		)
 		(property "Package" "2512"
-			(at 340.36 100.33 0)
+			(at 361.95 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5694,8 +5882,8 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "3521100RFT"
-			(at 340.36 100.33 0)
+		(property "Manufacturer_Part_Number" "RM25J301CT-U"
+			(at 361.95 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5704,7 +5892,7 @@
 			)
 		)
 		(property "Pakcage" ""
-			(at 340.36 100.33 90)
+			(at 361.95 99.06 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5735,7 +5923,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 330.2 137.16 0)
+		(at 337.82 162.56 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5744,7 +5932,7 @@
 		(dnp no)
 		(uuid "2a9c8988-0899-4c7c-bb83-ad63edc5a1df")
 		(property "Reference" "#PWR079"
-			(at 330.2 143.51 0)
+			(at 337.82 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5753,7 +5941,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 330.2 142.24 0)
+			(at 337.82 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5761,7 +5949,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 330.2 137.16 0)
+			(at 337.82 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5770,7 +5958,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 330.2 137.16 0)
+			(at 337.82 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5779,7 +5967,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 330.2 137.16 0)
+			(at 337.82 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5995,7 +6183,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "261k"
+		(property "Value" "249k"
 			(at 109.474 124.714 0)
 			(effects
 				(font
@@ -6040,7 +6228,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-07261KL"
+		(property "Manufacturer_Part_Number" "RMCF0402FT249K"
 			(at 111.76 123.19 0)
 			(effects
 				(font
@@ -6154,7 +6342,7 @@
 		(dnp no)
 		(uuid "4bb3ad7e-ab53-4d25-8e8b-7e225776967f")
 		(property "Reference" "D6"
-			(at 70.612 106.172 90)
+			(at 59.436 105.918 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6162,8 +6350,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS diode P4SMA33A-Q"
-			(at 50.038 108.204 90)
+		(property "Value" "TVS diode 36V"
+			(at 59.436 108.458 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6198,7 +6386,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "P4SMA33A-Q"
+		(property "Manufacturer_Part_Number" "P4SMA36A-Q"
 			(at 76.2 106.68 90)
 			(effects
 				(font
@@ -6809,7 +6997,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "25.5k"
 			(at 145.034 189.484 0)
 			(effects
 				(font
@@ -6854,7 +7042,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RMCF0402FT10K0"
+		(property "Manufacturer_Part_Number" "RMCF0402FT25K5"
 			(at 147.32 187.96 0)
 			(effects
 				(font
@@ -6895,7 +7083,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 330.2 105.41 0)
+		(at 337.82 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6903,7 +7091,7 @@
 		(dnp no)
 		(uuid "6433d98f-9ca3-4c5c-9b10-3773f0055ef9")
 		(property "Reference" "R91"
-			(at 327.406 104.648 0)
+			(at 335.026 124.968 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -6912,7 +7100,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 328.676 106.426 0)
+			(at 336.296 126.746 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6921,7 +7109,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 330.2 105.41 0)
+			(at 337.82 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6930,7 +7118,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 330.2 105.41 0)
+			(at 337.82 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6939,7 +7127,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 330.2 105.41 0)
+			(at 337.82 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6948,7 +7136,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 330.2 105.41 0)
+			(at 337.82 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6957,7 +7145,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "RC0402FR-07100KL"
-			(at 330.2 105.41 0)
+			(at 337.82 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6966,7 +7154,7 @@
 			)
 		)
 		(property "Pakcage" ""
-			(at 330.2 105.41 0)
+			(at 337.82 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7327,7 +7515,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 320.04 137.16 0)
+		(at 327.66 162.56 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7336,7 +7524,7 @@
 		(dnp no)
 		(uuid "89626285-b7d4-4410-8243-2fb40ffac2da")
 		(property "Reference" "#PWR078"
-			(at 320.04 143.51 0)
+			(at 327.66 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7345,7 +7533,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 320.04 142.24 0)
+			(at 327.66 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7353,7 +7541,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 320.04 137.16 0)
+			(at 327.66 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7362,7 +7550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 320.04 137.16 0)
+			(at 327.66 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7371,7 +7559,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 320.04 137.16 0)
+			(at 327.66 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7496,7 +7684,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
-		(at 327.66 125.73 0)
+		(at 335.28 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7504,7 +7692,7 @@
 		(dnp no)
 		(uuid "8cc1e22d-fecd-4479-88bb-b98456288fe4")
 		(property "Reference" "Q4"
-			(at 333.248 123.952 0)
+			(at 340.868 149.352 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7513,7 +7701,7 @@
 			)
 		)
 		(property "Value" "2N7002KW"
-			(at 333.248 126.238 0)
+			(at 340.868 151.638 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7522,7 +7710,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-323_SC-70"
-			(at 332.74 127.635 0)
+			(at 340.36 153.035 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7533,7 +7721,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 332.74 129.54 0)
+			(at 340.36 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7543,7 +7731,7 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 327.66 125.73 0)
+			(at 335.28 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7552,7 +7740,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "2N7002KW"
-			(at 327.66 125.73 0)
+			(at 335.28 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7561,7 +7749,7 @@
 			)
 		)
 		(property "Package" "SOT-323"
-			(at 327.66 125.73 0)
+			(at 335.28 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7570,7 +7758,7 @@
 			)
 		)
 		(property "Pakcage" ""
-			(at 327.66 125.73 0)
+			(at 335.28 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8099,7 +8287,7 @@
 				)
 			)
 		)
-		(property "Value" "25A Fuse"
+		(property "Value" "30A Fuse"
 			(at 67.31 95.25 90)
 			(effects
 				(font
@@ -8134,7 +8322,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SF-1206HV25M-2"
+		(property "Manufacturer_Part_Number" "SF-1206HV30M-2"
 			(at 67.31 99.06 90)
 			(effects
 				(font
@@ -8184,7 +8372,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 320.04 132.08 0)
+		(at 327.66 157.48 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8193,7 +8381,7 @@
 		(dnp no)
 		(uuid "a1fc84b3-fda6-4455-bf65-b787b5e003c2")
 		(property "Reference" "R96"
-			(at 315.214 131.064 0)
+			(at 322.834 156.464 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -8202,7 +8390,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 313.436 132.842 0)
+			(at 321.056 158.242 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8211,7 +8399,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 320.04 132.08 0)
+			(at 327.66 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8220,7 +8408,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 320.04 132.08 0)
+			(at 327.66 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8229,7 +8417,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 320.04 132.08 0)
+			(at 327.66 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8238,7 +8426,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 320.04 132.08 0)
+			(at 327.66 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8247,7 +8435,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "RC0402FR-07100KL"
-			(at 320.04 132.08 0)
+			(at 327.66 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8256,7 +8444,7 @@
 			)
 		)
 		(property "Pakcage" ""
-			(at 320.04 132.08 0)
+			(at 327.66 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9399,7 +9587,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 330.2 114.3 0)
+		(at 337.82 139.7 0)
 		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9408,7 +9596,7 @@
 		(dnp no)
 		(uuid "e8b7aea2-29d5-4344-9c6a-1c70ab006e7f")
 		(property "Reference" "R93"
-			(at 324.104 113.284 0)
+			(at 331.724 138.684 0)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -9417,7 +9605,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 323.596 115.062 0)
+			(at 331.216 140.462 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9426,7 +9614,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 330.2 114.3 0)
+			(at 337.82 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9435,7 +9623,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 330.2 114.3 0)
+			(at 337.82 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9444,7 +9632,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 330.2 114.3 0)
+			(at 337.82 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9453,7 +9641,7 @@
 			)
 		)
 		(property "Package" "0402"
-			(at 330.2 114.3 0)
+			(at 337.82 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9462,7 +9650,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "RC0402FR-07100KL"
-			(at 330.2 114.3 0)
+			(at 337.82 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9471,7 +9659,7 @@
 			)
 		)
 		(property "Pakcage" ""
-			(at 330.2 114.3 0)
+			(at 337.82 139.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9501,6 +9689,93 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:DZ2S120X0L")
+		(at 350.52 116.84 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ebd84e7c-aa06-444b-8ed1-5ae695c76294")
+		(property "Reference" "D16"
+			(at 356.87 117.094 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "12V Zener diode"
+			(at 359.156 123.952 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-523"
+			(at 354.965 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 350.52 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "150mW Silicon Planar Zener Diode, 12V, SOD-523"
+			(at 350.52 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer_Part_Number" "EDZVFHT2R12B"
+			(at 350.52 116.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Package" "SOD-523"
+			(at 350.52 116.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3deb020b-0b3b-4b35-91a6-bc709e832336")
+		)
+		(pin "2"
+			(uuid "027776a3-15db-4ce5-a479-9599cfe09c2e")
+		)
+		(instances
+			(project "openbms"
+				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/c92ba047-3428-463c-8e45-3398093085a4"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:SMAJ5.0A")
 		(at 217.17 106.68 270)
 		(unit 1)
@@ -9510,7 +9785,7 @@
 		(dnp no)
 		(uuid "f17e8dec-1acb-45aa-ad09-352459110fdf")
 		(property "Reference" "D7"
-			(at 191.262 105.918 90)
+			(at 198.882 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9518,8 +9793,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TVS diode P4SMA33A-Q"
-			(at 191.008 108.204 90)
+		(property "Value" "TVS diode 36V"
+			(at 198.628 107.696 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9554,7 +9829,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "P4SMA33A-Q"
+		(property "Manufacturer_Part_Number" "P4SMA36A-Q"
 			(at 217.17 106.68 90)
 			(effects
 				(font
@@ -9620,7 +9895,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "137k"
+		(property "Value" "121k"
 			(at 119.634 124.714 0)
 			(effects
 				(font
@@ -9665,7 +9940,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0402FR-07137KL"
+		(property "Manufacturer_Part_Number" "RMCF0402FT121K"
 			(at 121.92 123.19 0)
 			(effects
 				(font
