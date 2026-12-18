@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "42efaa0a-d3b9-44b2-a526-1a3cf616e8bf")
 	(paper "A4")
 	(title_block
@@ -21,8 +21,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -31,6 +35,8 @@
 			)
 			(property "Value" "Conn_01x02"
 				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -39,47 +45,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Conn_01x02_1_1"
@@ -163,8 +179,12 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
 				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -173,6 +193,8 @@
 			)
 			(property "Value" "Conn_01x08"
 				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -181,47 +203,57 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(property "ki_fp_filters" "Connector*:*_1x??_*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
 			(symbol "Conn_01x08_1_1"
@@ -471,27 +503,33 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Small"
+		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 0.254)
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
-			(property "Reference" "R"
-				(at 0 0 90)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
-						(size 1.016 1.016)
+						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "R_Small"
-				(at 1.778 0 90)
+			(property "Value" "SolderJumper_2_Open"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -500,55 +538,102 @@
 			)
 			(property "Footprint" ""
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Solder Jumper, 2-pole, open"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "solder jumper SPST"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "Description" "Resistor, small symbol"
+			(property "ki_fp_filters" "SolderJumper*Open*"
 				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(hide yes)
 				)
 			)
-			(property "ki_keywords" "R resistor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "SolderJumper_2_Open_0_1"
+				(polyline
+					(pts
+						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "R_Small_0_1"
-				(rectangle
-					(start -0.762 1.778)
-					(end 0.762 -1.778)
 					(stroke
-						(width 0.2032)
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.254 -1.016)
+					(mid -1.2656 0)
+					(end -0.254 1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start 0.254 1.016)
+					(mid 1.2656 0)
+					(end 0.254 -1.016)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 1.016) (xy 0.254 -1.016)
+					)
+					(stroke
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -556,11 +641,11 @@
 					)
 				)
 			)
-			(symbol "R_Small_1_1"
+			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
-					(at 0 2.54 270)
-					(length 0.762)
-					(name "~"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -576,9 +661,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 90)
-					(length 0.762)
-					(name "~"
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -619,44 +704,44 @@
 		(uuid "ab818195-ebaf-437b-9e03-c1b85305003c")
 	)
 	(junction
-		(at 132.08 53.34)
+		(at 99.06 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1ab90d80-a290-420f-ae52-e8a1f5fdfa2e")
 	)
 	(junction
-		(at 132.08 68.58)
+		(at 99.06 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2deee9be-4c35-4b1f-92d8-2232db4de401")
 	)
 	(junction
-		(at 132.08 91.44)
+		(at 99.06 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43c2db9e-47c8-4fee-a11b-c4d08c26c8df")
 	)
 	(junction
-		(at 132.08 83.82)
+		(at 99.06 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4aadae86-6daf-4cd1-b638-bdbc4609e465")
 	)
 	(junction
-		(at 132.08 60.96)
+		(at 99.06 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5935f6eb-2c9e-424b-979d-79ef5a5f9e1c")
 	)
 	(junction
-		(at 132.08 76.2)
+		(at 99.06 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96d33cfc-87d4-438e-a866-415e99e97d21")
 	)
 	(wire
 		(pts
-			(xy 132.08 68.58) (xy 132.08 69.85)
+			(xy 99.06 80.01) (xy 99.06 81.28)
 		)
 		(stroke
 			(width 0)
@@ -666,7 +751,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 81.28) (xy 110.49 81.28)
+			(xy 83.82 107.95) (xy 77.47 107.95)
 		)
 		(stroke
 			(width 0)
@@ -676,7 +761,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 68.58) (xy 132.08 68.58)
+			(xy 86.36 80.01) (xy 99.06 80.01)
 		)
 		(stroke
 			(width 0)
@@ -686,7 +771,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 82.55) (xy 132.08 83.82)
+			(xy 99.06 104.14) (xy 99.06 105.41)
 		)
 		(stroke
 			(width 0)
@@ -696,7 +781,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 139.7) (xy 125.73 139.7)
+			(xy 81.28 166.37) (xy 92.71 166.37)
 		)
 		(stroke
 			(width 0)
@@ -706,7 +791,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 78.74) (xy 110.49 78.74)
+			(xy 81.28 105.41) (xy 77.47 105.41)
 		)
 		(stroke
 			(width 0)
@@ -716,7 +801,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 60.96) (xy 132.08 62.23)
+			(xy 99.06 67.31) (xy 99.06 68.58)
 		)
 		(stroke
 			(width 0)
@@ -726,7 +811,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 60.96) (xy 116.84 81.28)
+			(xy 83.82 67.31) (xy 83.82 107.95)
 		)
 		(stroke
 			(width 0)
@@ -736,7 +821,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 91.44) (xy 137.16 91.44)
+			(xy 99.06 118.11) (xy 104.14 118.11)
 		)
 		(stroke
 			(width 0)
@@ -746,7 +831,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 96.52) (xy 137.16 96.52)
+			(xy 77.47 123.19) (xy 104.14 123.19)
 		)
 		(stroke
 			(width 0)
@@ -756,7 +841,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 90.17) (xy 132.08 91.44)
+			(xy 99.06 116.84) (xy 99.06 118.11)
 		)
 		(stroke
 			(width 0)
@@ -766,7 +851,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 137.16) (xy 111.76 137.16)
+			(xy 81.28 163.83) (xy 78.74 163.83)
 		)
 		(stroke
 			(width 0)
@@ -776,7 +861,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 85.09) (xy 132.08 83.82)
+			(xy 99.06 106.68) (xy 99.06 105.41)
 		)
 		(stroke
 			(width 0)
@@ -786,7 +871,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 76.2) (xy 121.92 86.36)
+			(xy 88.9 92.71) (xy 88.9 113.03)
 		)
 		(stroke
 			(width 0)
@@ -796,7 +881,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 132.08) (xy 125.73 132.08)
+			(xy 81.28 158.75) (xy 92.71 158.75)
 		)
 		(stroke
 			(width 0)
@@ -806,7 +891,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 68.58) (xy 119.38 83.82)
+			(xy 86.36 80.01) (xy 86.36 110.49)
 		)
 		(stroke
 			(width 0)
@@ -816,7 +901,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 53.34) (xy 114.3 78.74)
+			(xy 81.28 54.61) (xy 81.28 105.41)
 		)
 		(stroke
 			(width 0)
@@ -826,7 +911,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 83.82) (xy 124.46 88.9)
+			(xy 91.44 105.41) (xy 91.44 115.57)
 		)
 		(stroke
 			(width 0)
@@ -836,7 +921,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 123.19) (xy 111.76 123.19)
+			(xy 92.71 149.86) (xy 78.74 149.86)
 		)
 		(stroke
 			(width 0)
@@ -846,7 +931,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 60.96) (xy 137.16 60.96)
+			(xy 99.06 67.31) (xy 104.14 67.31)
 		)
 		(stroke
 			(width 0)
@@ -856,7 +941,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 120.65) (xy 111.76 120.65)
+			(xy 92.71 147.32) (xy 78.74 147.32)
 		)
 		(stroke
 			(width 0)
@@ -866,7 +951,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 86.36) (xy 110.49 86.36)
+			(xy 88.9 113.03) (xy 77.47 113.03)
 		)
 		(stroke
 			(width 0)
@@ -876,7 +961,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 88.9) (xy 110.49 88.9)
+			(xy 91.44 115.57) (xy 77.47 115.57)
 		)
 		(stroke
 			(width 0)
@@ -886,7 +971,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 68.58) (xy 137.16 68.58)
+			(xy 99.06 80.01) (xy 104.14 80.01)
 		)
 		(stroke
 			(width 0)
@@ -896,7 +981,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 59.69) (xy 132.08 60.96)
+			(xy 99.06 66.04) (xy 99.06 67.31)
 		)
 		(stroke
 			(width 0)
@@ -906,7 +991,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 132.08) (xy 114.3 134.62)
+			(xy 81.28 158.75) (xy 81.28 161.29)
 		)
 		(stroke
 			(width 0)
@@ -916,7 +1001,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 134.62) (xy 111.76 134.62)
+			(xy 81.28 161.29) (xy 78.74 161.29)
 		)
 		(stroke
 			(width 0)
@@ -926,7 +1011,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 76.2) (xy 132.08 77.47)
+			(xy 99.06 92.71) (xy 99.06 93.98)
 		)
 		(stroke
 			(width 0)
@@ -936,7 +1021,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 83.82) (xy 137.16 83.82)
+			(xy 99.06 105.41) (xy 104.14 105.41)
 		)
 		(stroke
 			(width 0)
@@ -946,7 +1031,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 53.34) (xy 132.08 53.34)
+			(xy 81.28 54.61) (xy 99.06 54.61)
 		)
 		(stroke
 			(width 0)
@@ -956,7 +1041,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 76.2) (xy 137.16 76.2)
+			(xy 99.06 92.71) (xy 104.14 92.71)
 		)
 		(stroke
 			(width 0)
@@ -966,7 +1051,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 53.34) (xy 137.16 53.34)
+			(xy 99.06 54.61) (xy 104.14 54.61)
 		)
 		(stroke
 			(width 0)
@@ -976,7 +1061,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 67.31) (xy 132.08 68.58)
+			(xy 99.06 78.74) (xy 99.06 80.01)
 		)
 		(stroke
 			(width 0)
@@ -986,7 +1071,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 53.34) (xy 132.08 54.61)
+			(xy 99.06 54.61) (xy 99.06 55.88)
 		)
 		(stroke
 			(width 0)
@@ -996,7 +1081,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 91.44) (xy 132.08 91.44)
+			(xy 77.47 118.11) (xy 99.06 118.11)
 		)
 		(stroke
 			(width 0)
@@ -1006,7 +1091,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 139.7) (xy 114.3 137.16)
+			(xy 81.28 166.37) (xy 81.28 163.83)
 		)
 		(stroke
 			(width 0)
@@ -1016,7 +1101,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 83.82) (xy 124.46 83.82)
+			(xy 99.06 105.41) (xy 91.44 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1026,7 +1111,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 74.93) (xy 132.08 76.2)
+			(xy 99.06 91.44) (xy 99.06 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1036,7 +1121,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 76.2) (xy 132.08 76.2)
+			(xy 88.9 92.71) (xy 99.06 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1046,7 +1131,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 83.82) (xy 110.49 83.82)
+			(xy 86.36 110.49) (xy 77.47 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1056,7 +1141,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.84 60.96) (xy 132.08 60.96)
+			(xy 83.82 67.31) (xy 99.06 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1066,7 +1151,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 93.98) (xy 137.16 93.98)
+			(xy 77.47 120.65) (xy 104.14 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1076,7 +1161,7 @@
 	)
 	(hierarchical_label "BATT_CELL_1"
 		(shape bidirectional)
-		(at 137.16 93.98 0)
+		(at 104.14 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1090,7 +1175,7 @@
 	)
 	(hierarchical_label "BATT_CELL_GND"
 		(shape bidirectional)
-		(at 137.16 96.52 0)
+		(at 104.14 123.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1104,7 +1189,7 @@
 	)
 	(hierarchical_label "BATT_CELL_5"
 		(shape bidirectional)
-		(at 137.16 68.58 0)
+		(at 104.14 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1118,7 +1203,7 @@
 	)
 	(hierarchical_label "BATT_PWR_GND"
 		(shape bidirectional)
-		(at 125.73 132.08 0)
+		(at 92.71 158.75 0)
 		(effects
 			(font
 				(size 2.032 2.032)
@@ -1132,7 +1217,7 @@
 	)
 	(hierarchical_label "BATT_CELL_6"
 		(shape bidirectional)
-		(at 137.16 60.96 0)
+		(at 104.14 67.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1146,7 +1231,7 @@
 	)
 	(hierarchical_label "BATT_CELL_3"
 		(shape bidirectional)
-		(at 137.16 83.82 0)
+		(at 104.14 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1160,7 +1245,7 @@
 	)
 	(hierarchical_label "BATT_CELL_2"
 		(shape bidirectional)
-		(at 137.16 91.44 0)
+		(at 104.14 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1174,7 +1259,7 @@
 	)
 	(hierarchical_label "BATT_CELL_4"
 		(shape bidirectional)
-		(at 137.16 76.2 0)
+		(at 104.14 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1188,7 +1273,7 @@
 	)
 	(hierarchical_label "BATT_CELL_7"
 		(shape bidirectional)
-		(at 137.16 53.34 0)
+		(at 104.14 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1202,7 +1287,7 @@
 	)
 	(hierarchical_label "BATT_NTC_GND"
 		(shape output)
-		(at 125.73 123.19 0)
+		(at 92.71 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1216,7 +1301,7 @@
 	)
 	(hierarchical_label "BATT_PWR_VCC"
 		(shape bidirectional)
-		(at 125.73 139.7 0)
+		(at 92.71 166.37 0)
 		(effects
 			(font
 				(size 2.032 2.032)
@@ -1230,7 +1315,7 @@
 	)
 	(hierarchical_label "BATT_NTC_POS"
 		(shape output)
-		(at 125.73 120.65 0)
+		(at 92.71 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1243,25 +1328,21 @@
 		(uuid "d1589081-309a-4c30-8486-4e8aa276c70b")
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 132.08 80.01 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 99.06 86.36 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(dnp yes)
-		(uuid "09642ca3-152a-40c9-9cc2-a2e2c804d402")
-		(property "Reference" "R107"
-			(at 129.286 79.502 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0R"
-			(at 129.794 81.534 0)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1fa75fc4-bbee-4d93-b364-c5d875216030")
+		(property "Reference" "JP3"
+			(at 101.6 85.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1269,95 +1350,103 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 132.08 80.01 0)
+		(property "Value" "Solder Jumper Open"
+			(at 101.6 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 132.08 80.01 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 99.06 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 132.08 80.01 0)
+		(property "Datasheet" ""
+			(at 106.68 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Package" "0402"
-			(at 132.08 80.01 0)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 104.14 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CR0402AJ/-000GAS"
-			(at 132.08 80.01 0)
+		(property "Manufacturer_Part_Number" "-"
+			(at 99.06 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Pakcage" ""
-			(at 132.08 80.01 0)
+		(property "Package" "-"
+			(at 99.06 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "6962fdc7-4d41-406c-a89c-9cc10f6632fe")
 		)
 		(pin "1"
-			(uuid "a87aafbf-befb-41d2-a342-86003c7e4fd6")
+			(uuid "b77a6170-c6ff-457b-8599-474ec98971a7")
+		)
+		(pin "2"
+			(uuid "4b633d88-6824-4cc2-8608-cbaa7ad5356b")
 		)
 		(instances
 			(project "openbms"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
-					(reference "R107")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 132.08 87.63 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 99.06 111.76 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(dnp yes)
-		(uuid "223b295b-3b71-4d6e-97c4-1f0343931c57")
-		(property "Reference" "R114"
-			(at 129.286 87.122 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0R"
-			(at 129.794 89.154 0)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7154a83e-449c-41be-9ba8-6e3828427d66")
+		(property "Reference" "JP1"
+			(at 101.6 110.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1365,95 +1454,103 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 132.08 87.63 0)
+		(property "Value" "Solder Jumper Open"
+			(at 101.6 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 132.08 87.63 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 99.06 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 132.08 87.63 0)
+		(property "Datasheet" ""
+			(at 106.68 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Package" "0402"
-			(at 132.08 87.63 0)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 104.14 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CR0402AJ/-000GAS"
-			(at 132.08 87.63 0)
+		(property "Manufacturer_Part_Number" "-"
+			(at 99.06 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Pakcage" ""
-			(at 132.08 87.63 0)
+		(property "Package" "-"
+			(at 99.06 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "df02b3b1-3b2f-4d63-9747-b743ac3da586")
 		)
 		(pin "1"
-			(uuid "bbe85d8b-fefb-4a72-bd8a-b17b863f253b")
+			(uuid "e6af04f9-348a-4b74-afd7-ce3bde43c7f0")
+		)
+		(pin "2"
+			(uuid "741bc1c1-05e8-4be5-b3c6-cbd2a069bcd7")
 		)
 		(instances
 			(project "openbms"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
-					(reference "R114")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 132.08 72.39 0)
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 99.06 99.06 90)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(dnp yes)
-		(uuid "2524dc9c-35f4-4cd8-b737-db5be02aec89")
-		(property "Reference" "R106"
-			(at 129.286 71.882 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0R"
-			(at 129.794 73.914 0)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "767eddf5-aa16-4bf6-a600-71baa59550b3")
+		(property "Reference" "JP2"
+			(at 101.6 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1461,262 +1558,82 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 132.08 72.39 0)
+		(property "Value" "Solder Jumper Open"
+			(at 101.6 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify right)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 132.08 72.39 0)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 99.06 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Description" "Resistor, small symbol"
-			(at 132.08 72.39 0)
+		(property "Datasheet" ""
+			(at 106.68 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Package" "0402"
-			(at 132.08 72.39 0)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 104.14 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CR0402AJ/-000GAS"
-			(at 132.08 72.39 0)
+		(property "Manufacturer_Part_Number" "-"
+			(at 99.06 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Pakcage" ""
-			(at 132.08 72.39 0)
+		(property "Package" "-"
+			(at 99.06 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "8c73b92f-467f-4e4a-a90a-21cfee49817f")
 		)
 		(pin "1"
-			(uuid "b2e3bd98-84cb-4465-aea1-92ef4ab7f177")
+			(uuid "687edbe5-d632-4050-a3bb-429862a5d6f9")
+		)
+		(pin "2"
+			(uuid "73072732-fedc-4848-84ba-f8e9f248538f")
 		)
 		(instances
 			(project "openbms"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
-					(reference "R106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 132.08 57.15 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "6a87db61-ce8c-4789-b62c-e3ea98a309e0")
-		(property "Reference" "R104"
-			(at 129.286 56.642 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0R"
-			(at 129.794 58.674 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 132.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 132.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 132.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package" "0402"
-			(at 132.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CR0402AJ/-000GAS"
-			(at 132.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pakcage" ""
-			(at 132.08 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "6bb32390-67d6-4c4d-b411-fcf0bc81fb31")
-		)
-		(pin "1"
-			(uuid "e45ee09e-684f-4a62-b397-0baa897e23e3")
-		)
-		(instances
-			(project "openbms"
-				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
-					(reference "R104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 132.08 64.77 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "7ba1dbad-373f-4bc6-853d-faf75aa2edbe")
-		(property "Reference" "R105"
-			(at 129.286 64.262 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "0R"
-			(at 129.794 66.294 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 132.08 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 132.08 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 132.08 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Package" "0402"
-			(at 132.08 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CR0402AJ/-000GAS"
-			(at 132.08 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Pakcage" ""
-			(at 132.08 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "453326c4-630d-4144-a037-a1ae74b55950")
-		)
-		(pin "1"
-			(uuid "0f17647b-b29f-4eb5-902c-d59c9e0d4588")
-		)
-		(instances
-			(project "openbms"
-				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
-					(reference "R105")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -1724,17 +1641,21 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 106.68 120.65 0)
+		(at 73.66 147.32 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80bd9a73-d48d-4212-9c3a-bbba62c9c64f")
 		(property "Reference" "J4"
-			(at 104.14 120.6499 0)
+			(at 71.12 147.3199 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1743,7 +1664,9 @@
 			)
 		)
 		(property "Value" "2-pin JST connector"
-			(at 104.14 123.1899 0)
+			(at 71.12 149.8599 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1752,57 +1675,69 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal"
-			(at 106.68 120.65 0)
+			(at 73.66 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 106.68 120.65 0)
+		(property "Datasheet" ""
+			(at 73.66 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 106.68 120.65 0)
+			(at 73.66 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Package" "2-pin JST connector"
-			(at 106.68 120.65 0)
+			(at 73.66 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer_Part_Number" "S2B-XH-A"
-			(at 106.68 120.65 0)
+			(at 73.66 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Pakcage" ""
-			(at 106.68 120.65 0)
+			(at 73.66 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -1822,17 +1757,21 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x08")
-		(at 105.41 86.36 0)
+		(at 72.39 113.03 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ae528521-302c-4ee2-8ba8-e09c8fa31040")
 		(property "Reference" "J3"
-			(at 102.87 86.3599 0)
+			(at 69.85 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1841,7 +1780,9 @@
 			)
 		)
 		(property "Value" "8-pin JST connector"
-			(at 102.87 88.8999 0)
+			(at 69.85 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1850,57 +1791,69 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_XH_S8B-XH-A_1x08_P2.50mm_Horizontal"
-			(at 105.41 86.36 0)
+			(at 72.39 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 105.41 86.36 0)
+		(property "Datasheet" ""
+			(at 72.39 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 105.41 86.36 0)
+			(at 72.39 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Package" "8-pin JST connector"
-			(at 105.41 86.36 0)
+			(at 72.39 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer_Part_Number" "S8B-XH-A"
-			(at 105.41 86.36 0)
+			(at 72.39 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Pakcage" ""
-			(at 105.41 86.36 0)
+			(at 72.39 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "4"
@@ -1937,17 +1890,125 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 99.06 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bcf0ea03-21f4-4340-adf8-ad1c840359cb")
+		(property "Reference" "JP5"
+			(at 101.6 59.6899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Solder Jumper Open"
+			(at 101.6 62.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 104.14 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "-"
+			(at 99.06 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "-"
+			(at 99.06 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c2ec20a-a0be-4c93-afae-f395d11312ed")
+		)
+		(pin "2"
+			(uuid "b4e67997-9cdd-4cf4-b0ee-709a33df43a6")
+		)
+		(instances
+			(project "openbms"
+				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 106.68 134.62 0)
+		(at 73.66 161.29 0)
 		(mirror y)
 		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "e61aa892-d9d6-401f-95fa-ed62dd32531f")
 		(property "Reference" "J5"
-			(at 102.87 134.874 0)
+			(at 69.85 161.544 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1955,7 +2016,9 @@
 			)
 		)
 		(property "Value" "XT60PW-M connector"
-			(at 93.98 137.16 0)
+			(at 60.96 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1963,57 +2026,69 @@
 			)
 		)
 		(property "Footprint" "custom_library:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
-			(at 106.68 134.62 0)
+			(at 73.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 106.68 134.62 0)
+		(property "Datasheet" ""
+			(at 73.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 106.68 134.62 0)
+			(at 73.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Package" "XT60PW-M connector"
-			(at 106.68 134.62 0)
+			(at 73.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer_Part_Number" "XT60PW-M"
-			(at 106.68 134.62 0)
+			(at 73.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Pakcage" ""
-			(at 106.68 134.62 0)
+			(at 73.66 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2026,6 +2101,110 @@
 			(project "openbms"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 99.06 73.66 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e94f7c3f-a81e-4b05-9ab7-8ad508a656bc")
+		(property "Reference" "JP4"
+			(at 101.6 72.3899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Solder Jumper Open"
+			(at 101.6 74.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_TrianglePad1.0x1.5mm"
+			(at 99.06 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 104.14 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" "-"
+			(at 99.06 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "-"
+			(at 99.06 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "849d4d65-fa92-49a2-b60b-abeb9ea4aa2a")
+		)
+		(pin "2"
+			(uuid "45b71945-5208-4653-8be3-0ce337d328b2")
+		)
+		(instances
+			(project "openbms"
+				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
+					(reference "JP4")
 					(unit 1)
 				)
 			)
