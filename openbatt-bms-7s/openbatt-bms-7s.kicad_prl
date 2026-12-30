@@ -61,7 +61,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "openbms.kicad_prl",
+    "filename": "openbatt-bms-7s.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {

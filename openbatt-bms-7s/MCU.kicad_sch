@@ -5,7 +5,7 @@
 	(uuid "ac414f16-be87-4fb8-a5b6-9434167cf786")
 	(paper "A3")
 	(title_block
-		(title "OpenBMS")
+		(title "OpenBatt BMS 7S")
 		(date "2026-12-11")
 		(rev "C")
 		(comment 2 "More at openbatt.dev")
@@ -6843,7 +6843,7 @@
 			(uuid "f8540979-496b-46f5-8403-1bc4f5f1c961")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR055")
 					(unit 1)
@@ -6921,7 +6921,7 @@
 			(uuid "797b06a9-41fe-4485-b93d-1b1106844c33")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0127")
 					(unit 1)
@@ -7055,7 +7055,7 @@
 			(uuid "4dd36f0f-b621-4f24-97bd-d6c57642a4d0")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "U16")
 					(unit 1)
@@ -7133,7 +7133,7 @@
 			(uuid "947c2ab0-5429-4d0a-91db-7889122ed7a6")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR052")
 					(unit 1)
@@ -7211,7 +7211,7 @@
 			(uuid "70f176a2-d55d-43ab-8cf6-33d54d011984")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR042")
 					(unit 1)
@@ -7288,7 +7288,7 @@
 			(uuid "162de6f3-8512-45f0-84b9-9319d20a1aea")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR049")
 					(unit 1)
@@ -7403,7 +7403,7 @@
 			(uuid "0d7e8412-e535-41ea-89ce-22dcdddbb722")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C25")
 					(unit 1)
@@ -7521,7 +7521,7 @@
 			(uuid "24b69322-2c23-4d38-878b-6093af0366d3")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "J1")
 					(unit 1)
@@ -7599,7 +7599,7 @@
 			(uuid "2cf1fa3e-42d0-4807-9802-cc1ec95b43d0")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR077")
 					(unit 1)
@@ -7677,7 +7677,7 @@
 			(uuid "68f3d68b-a30e-4fbe-8b99-ba9fb24911fa")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR066")
 					(unit 1)
@@ -7789,7 +7789,7 @@
 			(uuid "2dcdb301-539a-4701-992c-3c435f7db1de")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C27")
 					(unit 1)
@@ -7867,7 +7867,7 @@
 			(uuid "db88618c-713f-4f0b-8922-6a824b5be417")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0119")
 					(unit 1)
@@ -7945,7 +7945,7 @@
 			(uuid "1ef9c4cf-1204-40cd-b7b7-1120df85ee56")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR063")
 					(unit 1)
@@ -8059,7 +8059,7 @@
 			(uuid "4234eaa8-08eb-4e00-844c-6ce1c46665ce")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R85")
 					(unit 1)
@@ -8182,7 +8182,7 @@
 			(uuid "59b77050-e6ca-437a-b832-f5aed76e2fba")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "D5")
 					(unit 1)
@@ -8296,7 +8296,7 @@
 			(uuid "258713ce-5fde-40a8-9156-31c48d26f7f1")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R86")
 					(unit 1)
@@ -8374,7 +8374,7 @@
 			(uuid "03f71c90-2acd-4863-90ef-5dcb4d5b09c7")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR075")
 					(unit 1)
@@ -8488,7 +8488,7 @@
 			(uuid "ae2dab1c-709b-45be-b6c5-529169d0706a")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R87")
 					(unit 1)
@@ -8565,7 +8565,7 @@
 			(uuid "94a4600d-12e5-47ac-b91b-b0fce833eacb")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR051")
 					(unit 1)
@@ -8679,7 +8679,7 @@
 			(uuid "0d7cab05-6a47-4e40-a068-990c088fc9f7")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R84")
 					(unit 1)
@@ -8794,7 +8794,7 @@
 			(uuid "c231c9e6-94ee-431b-8582-0dde5cb09e3f")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C23")
 					(unit 1)
@@ -8909,7 +8909,7 @@
 			(uuid "062e14c3-024a-4d4c-8425-3252c268d279")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C47")
 					(unit 1)
@@ -9024,7 +9024,7 @@
 			(uuid "85d24dbc-a11d-4ff5-b242-767ebac215db")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C48")
 					(unit 1)
@@ -9103,7 +9103,7 @@
 			(uuid "3404853b-2317-4acf-b1d8-1f53baaea074")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0117")
 					(unit 1)
@@ -9181,7 +9181,7 @@
 			(uuid "fdafa6fc-519f-450e-a749-6f02c8403d0a")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0120")
 					(unit 1)
@@ -9258,7 +9258,7 @@
 			(uuid "ced8eb8b-3fcd-4893-b89c-4e1bd14b20e3")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR061")
 					(unit 1)
@@ -9372,7 +9372,7 @@
 			(uuid "40c45f90-2f67-4928-ba41-c60f893005b4")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R88")
 					(unit 1)
@@ -9486,7 +9486,7 @@
 			(uuid "9f1f5632-fb6b-407c-8460-7baa463ae120")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R122")
 					(unit 1)
@@ -9565,7 +9565,7 @@
 			(uuid "01a9de9c-1e8d-4b9c-84ec-b3d73375ad5a")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0125")
 					(unit 1)
@@ -9697,7 +9697,7 @@
 			(uuid "f7f2f0ab-38ce-478e-8ef7-2846f6a7b1d2")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "U17")
 					(unit 1)
@@ -9811,7 +9811,7 @@
 			(uuid "288cfc1f-bfb1-4223-988b-6c5ce8df1b98")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R78")
 					(unit 1)
@@ -9888,7 +9888,7 @@
 			(uuid "213d3b3d-d2ca-46ee-9b00-2bda5c3a0561")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR057")
 					(unit 1)
@@ -9966,7 +9966,7 @@
 			(uuid "cae5540c-c730-4530-9b58-aa71328c0dc8")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR037")
 					(unit 1)
@@ -10044,7 +10044,7 @@
 			(uuid "558ac300-7705-4681-a5c3-b3b79d1cf1ba")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR068")
 					(unit 1)
@@ -10158,7 +10158,7 @@
 			(uuid "55e7df30-dea3-4173-8d3a-4f954dc2f187")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R83")
 					(unit 1)
@@ -10235,7 +10235,7 @@
 			(uuid "907929e8-e417-4329-8d4e-59d67f77f246")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR059")
 					(unit 1)
@@ -10313,7 +10313,7 @@
 			(uuid "43e188a5-93c8-456a-9ca4-373f5536eb5b")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0118")
 					(unit 1)
@@ -10390,7 +10390,7 @@
 			(uuid "1042b340-ef30-446e-ba54-a3ea64b5b679")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR065")
 					(unit 1)
@@ -10468,7 +10468,7 @@
 			(uuid "405aa1cf-94bc-4325-8411-880a7b6f24fd")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR062")
 					(unit 1)
@@ -10546,7 +10546,7 @@
 			(uuid "bdd5ff45-2779-4495-ad44-dceb3bc578f5")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR069")
 					(unit 1)
@@ -10625,7 +10625,7 @@
 			(uuid "ab65f000-de42-4c11-94db-e64b8045822e")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0124")
 					(unit 1)
@@ -10739,7 +10739,7 @@
 			(uuid "2f7ef784-f9db-4330-8e9f-a7ed3e0f4f42")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R119")
 					(unit 1)
@@ -10817,7 +10817,7 @@
 			(uuid "db89f2b9-45cf-4020-8bac-44b1016524fd")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR039")
 					(unit 1)
@@ -10895,7 +10895,7 @@
 			(uuid "03303de5-6749-491d-b6c4-8c4211b9ef3c")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR073")
 					(unit 1)
@@ -10973,7 +10973,7 @@
 			(uuid "52538914-4264-44c8-8bfb-6a51d65c1950")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR064")
 					(unit 1)
@@ -11096,7 +11096,7 @@
 			(uuid "acdbbb46-900d-48ae-aec8-3523464d7d7c")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "D4")
 					(unit 1)
@@ -11208,7 +11208,7 @@
 			(uuid "d0e40460-efd5-48b6-b331-941276be66a0")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C28")
 					(unit 1)
@@ -11287,7 +11287,7 @@
 			(uuid "3ce3447b-3f6c-4249-9a72-337c2ffc3cdd")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR056")
 					(unit 1)
@@ -11365,7 +11365,7 @@
 			(uuid "7df65107-2dbf-4c8d-972f-02c49bf3f3a5")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR047")
 					(unit 1)
@@ -11442,7 +11442,7 @@
 			(uuid "8f6228e2-b148-4fbd-bf90-d050d6a9fb94")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR048")
 					(unit 1)
@@ -11519,7 +11519,7 @@
 			(uuid "170d7f07-51f9-4b98-836f-2e6724818c9d")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR072")
 					(unit 1)
@@ -11597,7 +11597,7 @@
 			(uuid "f506eb92-b5a9-463f-9386-f8e6e0669735")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR031")
 					(unit 1)
@@ -11712,7 +11712,7 @@
 			(uuid "3f0607c1-048a-4e97-9577-722d8ef9b435")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C21")
 					(unit 1)
@@ -11791,7 +11791,7 @@
 			(uuid "3243ea44-ba7d-407a-939d-19a4e61b7ac8")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0121")
 					(unit 1)
@@ -11868,7 +11868,7 @@
 			(uuid "bc6a36d7-1017-4793-894d-17cde9d875f8")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR050")
 					(unit 1)
@@ -11946,7 +11946,7 @@
 			(uuid "29d8b090-e26a-474a-835a-f17e9676c8c0")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR074")
 					(unit 1)
@@ -12153,7 +12153,7 @@
 			(uuid "3b7596f5-6e4c-4a39-a912-6030b142a8fe")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "U21")
 					(unit 1)
@@ -12232,7 +12232,7 @@
 			(uuid "941ad66f-1746-4739-a3f9-56f6a285156f")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR058")
 					(unit 1)
@@ -12347,7 +12347,7 @@
 			(uuid "b93188e2-8f1f-4aae-bc6c-ca2c75310ba4")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C24")
 					(unit 1)
@@ -12425,7 +12425,7 @@
 			(uuid "e7d48fee-50d1-44cc-a1db-81ff8fe584db")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0126")
 					(unit 1)
@@ -12503,7 +12503,7 @@
 			(uuid "a74bf88c-3321-45dc-a154-5d7805053421")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR041")
 					(unit 1)
@@ -12581,7 +12581,7 @@
 			(uuid "1991824a-fcda-4c5a-862a-b5911f955650")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR045")
 					(unit 1)
@@ -12695,7 +12695,7 @@
 			(uuid "993465f5-16dd-47c5-9fb4-ccadad7735d7")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C35")
 					(unit 1)
@@ -12810,7 +12810,7 @@
 			(uuid "d47827bf-32ca-46ae-815d-464131a2fc33")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C46")
 					(unit 1)
@@ -12887,7 +12887,7 @@
 			(uuid "865765f4-427c-4954-a62a-04657dff0b77")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR060")
 					(unit 1)
@@ -13002,7 +13002,7 @@
 			(uuid "ee6be904-6322-4de0-a067-069499ad15d8")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C29")
 					(unit 1)
@@ -13080,7 +13080,7 @@
 			(uuid "5e964d1b-31cc-4ef7-8421-87b159f091c6")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR067")
 					(unit 1)
@@ -13194,7 +13194,7 @@
 			(uuid "09a2b2ee-d947-48ec-940f-64e45f2763da")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R121")
 					(unit 1)
@@ -13271,7 +13271,7 @@
 			(uuid "95a131d8-dde7-4318-8b4e-8515179272cd")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR070")
 					(unit 1)
@@ -13349,7 +13349,7 @@
 			(uuid "239f3b76-4e03-4e13-9c5f-07ae5cb473a8")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR054")
 					(unit 1)
@@ -13464,7 +13464,7 @@
 			(uuid "d442b807-9a5f-41c5-b0d4-142cc03d56f0")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C22")
 					(unit 1)
@@ -13578,7 +13578,7 @@
 			(uuid "84241f35-b849-405f-b3a2-f6c86a6d84c2")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R120")
 					(unit 1)
@@ -13656,7 +13656,7 @@
 			(uuid "0e67cd8f-88b0-4cc8-8523-56075c7de156")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR043")
 					(unit 1)
@@ -13734,7 +13734,7 @@
 			(uuid "39600ce1-7c87-49e4-9315-ef3265e475af")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR053")
 					(unit 1)
@@ -13848,7 +13848,7 @@
 			(uuid "e604074e-314e-49bf-9a93-3921269c49bc")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "Y2")
 					(unit 1)
@@ -14055,7 +14055,7 @@
 			(uuid "82ce94b5-bbb1-4760-a11d-70f4d7e8ed40")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "U22")
 					(unit 1)
@@ -14133,7 +14133,7 @@
 			(uuid "bae61624-fd72-46b3-9e1d-2087bd066893")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0123")
 					(unit 1)
@@ -14390,7 +14390,7 @@
 			(uuid "5fd324f0-91c0-4cdd-a8e4-de7117188fa9")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "U15")
 					(unit 1)
@@ -14504,7 +14504,7 @@
 			(uuid "e3f6d230-98d9-4a3a-9c6f-38dacafcfb33")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R82")
 					(unit 1)
@@ -14630,7 +14630,7 @@
 			(uuid "9b3ee970-4c82-4147-9d15-71e462a7d5f5")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "J2")
 					(unit 1)
@@ -14744,7 +14744,7 @@
 			(uuid "f0fb2cb8-84ed-4b1e-bb2b-30dc969e75cc")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R89")
 					(unit 1)
@@ -14857,7 +14857,7 @@
 			(uuid "182555f4-0877-4b74-99ea-101b66d160b5")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "L2")
 					(unit 1)
@@ -14935,7 +14935,7 @@
 			(uuid "26b40cc1-e663-483b-a6ed-e4a50b37f776")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR040")
 					(unit 1)
@@ -15050,7 +15050,7 @@
 			(uuid "bec36245-8683-4363-b531-f1e12af27e82")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C26")
 					(unit 1)
@@ -15165,7 +15165,7 @@
 			(uuid "d1f238f0-4baa-4d87-99b1-255203e2a46a")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "C30")
 					(unit 1)
@@ -15243,7 +15243,7 @@
 			(uuid "c2d78e0f-eb23-49dc-b1f6-0fe520a27807")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR044")
 					(unit 1)
@@ -15320,7 +15320,7 @@
 			(uuid "c65e1055-44cc-4ffc-a451-970baf890abc")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR071")
 					(unit 1)
@@ -15434,7 +15434,7 @@
 			(uuid "573294d5-2c99-4575-a54a-e29c7040ca55")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R81")
 					(unit 1)
@@ -15512,7 +15512,7 @@
 			(uuid "6a4de933-266c-42ea-a3fe-241ea54dd04d")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR046")
 					(unit 1)
@@ -15590,7 +15590,7 @@
 			(uuid "8a8af8d2-178d-46b6-842a-32359806901c")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR076")
 					(unit 1)
@@ -15704,7 +15704,7 @@
 			(uuid "a5bf2f38-f9c1-4568-a68e-75c44c6338a4")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R79")
 					(unit 1)
@@ -15818,7 +15818,7 @@
 			(uuid "06558798-ccb2-4af5-826d-bbc7a8b56ebd")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "R80")
 					(unit 1)
@@ -15897,7 +15897,7 @@
 			(uuid "1519ab88-d5a5-47f3-bb22-48430362996e")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0122")
 					(unit 1)
@@ -15974,7 +15974,7 @@
 			(uuid "9d278c37-a6d5-4b14-bb02-0aa9ea79fc4e")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/302af32a-55be-4f16-ab06-1e334aa3d667"
 					(reference "#PWR0113")
 					(unit 1)

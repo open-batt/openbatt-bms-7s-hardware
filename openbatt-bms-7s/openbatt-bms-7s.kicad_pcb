@@ -8,7 +8,7 @@
 	)
 	(paper "A5")
 	(title_block
-		(title "OpenBMS")
+		(title "OpenBatt BMS 7S")
 		(date "2026-12-11")
 		(rev "Rev C")
 		(comment 3 "More at openbatt.dev")

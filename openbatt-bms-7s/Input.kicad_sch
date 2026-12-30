@@ -5,7 +5,7 @@
 	(uuid "42efaa0a-d3b9-44b2-a526-1a3cf616e8bf")
 	(paper "A4")
 	(title_block
-		(title "OpenBMS")
+		(title "OpenBatt BMS 7S")
 		(date "2026-12-11")
 		(rev "C")
 		(comment 2 "More at openbatt.dev")
@@ -1423,7 +1423,7 @@
 			(uuid "4b633d88-6824-4cc2-8608-cbaa7ad5356b")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "JP3")
 					(unit 1)
@@ -1527,7 +1527,7 @@
 			(uuid "741bc1c1-05e8-4be5-b3c6-cbd2a069bcd7")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "JP1")
 					(unit 1)
@@ -1631,7 +1631,7 @@
 			(uuid "73072732-fedc-4848-84ba-f8e9f248538f")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "JP2")
 					(unit 1)
@@ -1747,7 +1747,7 @@
 			(uuid "b268cbc3-8df2-4b65-99d6-f418c7ad309d")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "J4")
 					(unit 1)
@@ -1881,7 +1881,7 @@
 			(uuid "b9ac3f04-2d28-48e5-b1a0-a819babb8004")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "J3")
 					(unit 1)
@@ -1985,7 +1985,7 @@
 			(uuid "b4e67997-9cdd-4cf4-b0ee-709a33df43a6")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "JP5")
 					(unit 1)
@@ -2098,7 +2098,7 @@
 			(uuid "6a7252a3-dbba-4dd9-837c-9f7bedf62a19")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "J5")
 					(unit 1)
@@ -2202,7 +2202,7 @@
 			(uuid "45b71945-5208-4653-8be3-0ce337d328b2")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "JP4")
 					(unit 1)

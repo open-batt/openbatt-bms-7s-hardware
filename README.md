@@ -1,4 +1,4 @@
-# OpenBMS
+# OpenBatt BMS 7S
 
 ![Hardware](https://img.shields.io/badge/Hardware-KiCAD-314CB0)
 ![Firmware](https://img.shields.io/badge/Firmware-STM32-03234B)
@@ -20,7 +20,7 @@ OpenBMS is an **open-source battery management system** for 2 to 7-cell Li-Ion a
 </table>
 
 ## Rev B is out!
-Schematic and layout updated, fixes applied. To check how it works and known issues check: [RevB Hardware Bringup and Issues](OpenBMS%20RevB%20Hardware%20Bringup%20and%20Issues.pdf)
+Schematic and layout updated, fixes applied. To check how it works and known issues check: [RevB Hardware Bringup and Issues](OpenBatt%20BMS%207S%20RevB%20Hardware%20Bringup%20and%20Issues.pdf)
 
 ## Related repositories
 

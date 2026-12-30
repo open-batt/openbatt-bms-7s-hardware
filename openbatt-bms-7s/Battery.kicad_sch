@@ -5,7 +5,7 @@
 	(uuid "42efaa0a-d3b9-44b2-a526-1a3cf616e8bf")
 	(paper "A4")
 	(title_block
-		(title "OpenBMS")
+		(title "OpenBatt BMS 7S")
 		(date "2026-03-24")
 		(rev "A")
 		(comment 2 "More at openbatt.dev")
@@ -1330,7 +1330,7 @@
 			(uuid "a87aafbf-befb-41d2-a342-86003c7e4fd6")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "R107")
 					(unit 1)
@@ -1426,7 +1426,7 @@
 			(uuid "bbe85d8b-fefb-4a72-bd8a-b17b863f253b")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "R114")
 					(unit 1)
@@ -1522,7 +1522,7 @@
 			(uuid "b2e3bd98-84cb-4465-aea1-92ef4ab7f177")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "R106")
 					(unit 1)
@@ -1618,7 +1618,7 @@
 			(uuid "e45ee09e-684f-4a62-b397-0baa897e23e3")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "R104")
 					(unit 1)
@@ -1714,7 +1714,7 @@
 			(uuid "0f17647b-b29f-4eb5-902c-d59c9e0d4588")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "R105")
 					(unit 1)
@@ -2023,7 +2023,7 @@
 			(uuid "6a7252a3-dbba-4dd9-837c-9f7bedf62a19")
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808/8aeffcc1-bfe4-45b7-adeb-55d5e06a12ef"
 					(reference "J5")
 					(unit 1)

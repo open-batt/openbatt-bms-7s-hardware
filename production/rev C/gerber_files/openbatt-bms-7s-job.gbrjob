@@ -5,12 +5,12 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-30T10:24:54+01:00"
+    "CreationDate": "2026-12-30T10:48:23+01:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "openbms",
-      "GUID": "6f70656e-626d-4732-9e6b-696361645f70",
+      "Name": "openbatt-bms-7s",
+      "GUID": "6f70656e-6261-4747-942d-626d732d3773",
       "Revision": "Rev C"
     },
     "Size": {
@@ -43,57 +43,57 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "openbms-F_Cu.gbr",
+      "Path": "openbatt-bms-7s-F_Cu.gbr",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-In1_Cu.gbr",
+      "Path": "openbatt-bms-7s-In1_Cu.gbr",
       "FileFunction": "Copper,L2,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-In2_Cu.gbr",
+      "Path": "openbatt-bms-7s-In2_Cu.gbr",
       "FileFunction": "Copper,L3,Inr",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-B_Cu.gbr",
+      "Path": "openbatt-bms-7s-B_Cu.gbr",
       "FileFunction": "Copper,L4,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-F_Paste.gbr",
+      "Path": "openbatt-bms-7s-F_Paste.gbr",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-B_Paste.gbr",
+      "Path": "openbatt-bms-7s-B_Paste.gbr",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-F_Silkscreen.gbr",
+      "Path": "openbatt-bms-7s-F_Silkscreen.gbr",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-B_Silkscreen.gbr",
+      "Path": "openbatt-bms-7s-B_Silkscreen.gbr",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "openbms-F_Mask.gbr",
+      "Path": "openbatt-bms-7s-F_Mask.gbr",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "openbms-B_Mask.gbr",
+      "Path": "openbatt-bms-7s-B_Mask.gbr",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "openbms-Edge_Cuts.gbr",
+      "Path": "openbatt-bms-7s-Edge_Cuts.gbr",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }

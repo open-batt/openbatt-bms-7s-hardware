@@ -5,7 +5,7 @@
 	(uuid "3abe05a4-d5e0-4a77-8655-1b6b9f639808")
 	(paper "A2")
 	(title_block
-		(title "OpenBMS")
+		(title "OpenBatt BMS 7S")
 		(date "2026-12-11")
 		(rev "C")
 		(comment 2 "More at openbatt.dev")
@@ -1315,7 +1315,7 @@
 			)
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808"
 					(page "3")
 				)
@@ -1467,7 +1467,7 @@
 			)
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808"
 					(page "6")
 				)
@@ -1827,7 +1827,7 @@
 			)
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808"
 					(page "2")
 				)
@@ -2031,7 +2031,7 @@
 			)
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808"
 					(page "5")
 				)
@@ -2131,7 +2131,7 @@
 			)
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808"
 					(page "7")
 				)
@@ -2348,7 +2348,7 @@
 			)
 		)
 		(instances
-			(project "openbms"
+			(project "openbatt-bms-7s"
 				(path "/3abe05a4-d5e0-4a77-8655-1b6b9f639808"
 					(page "4")
 				)

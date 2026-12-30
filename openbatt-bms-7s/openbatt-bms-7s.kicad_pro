@@ -747,7 +747,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "openbms.kicad_pro",
+    "filename": "openbatt-bms-7s.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -799,7 +799,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "..\\production\\rev C\\openbms.csv",
+    "bom_export_filename": "..\\production\\rev C\\BOM openbatt-bms-7s.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -1000,8 +1000,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "openbms.kicad_sch",
-        "name": "openbms",
+        "filename": "openbatt-bms-7s.kicad_sch",
+        "name": "openbatt-bms-7s",
         "uuid": "3abe05a4-d5e0-4a77-8655-1b6b9f639808"
       }
     ],
@@ -1011,7 +1011,7 @@
   "sheets": [
     [
       "3abe05a4-d5e0-4a77-8655-1b6b9f639808",
-      "openbms"
+      "openbatt-bms-7s"
     ],
     [
       "44c0cfe5-542a-476d-9fa1-75e9132622a6",
